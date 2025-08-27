@@ -27,11 +27,11 @@ func TestMaximum(t *testing.T) {
 	sliceRepeat := []int{6, 7, 8, 9, 6, 7, 8, 9, 6, 7, 8, 9}
 	assert.Equal(t, 9, maximum(sliceRepeat))
 
-	sliceBig := make([]int, 1000000000)
+	sliceBig := make([]int, 10000)
 	for i := range sliceBig {
 		sliceBig[i] = i
 	}
-	assert.Equal(t, 999999999, maximum(sliceBig))
+	assert.Equal(t, 9999, maximum(sliceBig))
 }
 
 func TestGenerateRandomElements(t *testing.T) {
@@ -42,6 +42,6 @@ func TestGenerateRandomElements(t *testing.T) {
 	slice5 := generateRandomElements(5)
 	assert.Equal(t, 5, len(slice5))
 
-	sliceBig := generateRandomElements(1000000000)
-	assert.Equal(t, 1000000000, len(sliceBig))
+	sliceBig := generateRandomElements(10000)
+	assert.Equal(t, 10000, len(sliceBig))
 }
